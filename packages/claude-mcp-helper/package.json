@@ -3,6 +3,7 @@
   "version": "1.0.24",
   "private": false,
   "description": "CLI tool for managing MCP servers in Claude Code workspaces",
+  "license": "MIT",
   "keywords": [
     "claude-code",
     "mcp",
